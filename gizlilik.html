@@ -148,8 +148,12 @@ ya da hesabını sildiğinde jeton sunucumuzdan silinir.</p>
 <p>Akort aleti ve bazı oyunlar çaldığın ya da söylediğin sesin <strong>perdesini</strong>
 (frekansını) ölçer; "Uçan Kuzu" oyunu ise yalnızca sesin <strong>ne kadar yüksek
 olduğunu</strong> (düzeyini) ölçer. Ses cihazının belleğinde anlık olarak analiz edilir ve
-sonuçta yalnızca <strong>bir sayı</strong> — örneğin "440 Hz" — kullanılır. Ses
-<strong>kaydedilmez, dosyaya yazılmaz ve hiçbir sunucuya gönderilmez.</strong>
+sonuçta yalnızca <strong>bir sayı</strong> — örneğin "440 Hz" — kullanılır.</p>
+<p>"Tersten Söyle" oyununda durum biraz farklıdır: oyun, söylediğin kısa sesi (en çok
+4 saniye) tersine çevirip sana geri dinletir. Bunun için ses, tur boyunca <strong>yalnızca
+cihazının belleğinde</strong> tutulur; tur bitince ya da oyundan çıkınca silinir.
+"Telefonu Uzat" biçiminde arkadaşının söylediği ses de aynı şekilde işlenir.</p>
+<p>Bütün bu durumlarda ses <strong>dosyaya yazılmaz ve hiçbir sunucuya gönderilmez.</strong>
 Uygulamayı kapattığında geriye hiçbir ses verisi kalmaz.</p>
 
 <h3>Kamera</h3>
@@ -252,7 +256,8 @@ zaten senin hakkında bilgi içermez.</p>
   diye saklanır.</li>
   <li><strong>Kimliksiz kullanım sayıları:</strong> toplam sayılar olarak süresiz.</li>
   <li><strong>Cihazındaki ilerleme:</strong> uygulamayı silene ya da sıfırlayana kadar.</li>
-  <li><strong>Mikrofon ve kamera verisi:</strong> hiçbir şekilde saklanmaz.</li>
+  <li><strong>Mikrofon ve kamera verisi:</strong> hiçbir şekilde saklanmaz ("Tersten Söyle"
+  oyununda ses yalnızca tur boyunca cihazının belleğinde durur, sonra silinir).</li>
 </ul>
 <p>Sunucumuzdan silinen veriler, altyapının kısa süreli kurtarma kopyalarında en çok 30 gün daha
 kalabilir; bu kopyalar başka amaçla kullanılmaz.</p>
